@@ -12,11 +12,18 @@
 | Phase | Dates | Milestone |
 |---|---|---|
 | P0 Setup and Python foundations | 3 to 5 Dec | M0: environment ready |
-| P1 Data foundation and EDA | 6 to 10 Dec | M1: data ready |
-| P2 Sentiment models and gold set | 11 to 18 Dec | M2: RQ1 and RQ2 results |
-| P3 Complaint themes | 19 to 23 Dec | M3: RQ3 results |
+| P1 Data foundation and EDA | 10 to 13 Dec | M1: data ready |
+| P2 Sentiment models and gold set | 14 to 19 Dec | M2: RQ1 and RQ2 results |
+| P3 Complaint themes | 20 to 23 Dec | M3: RQ3 results |
 | P4 Streamlit dashboard | 24, 26 to 29 Dec | M4: dashboard working |
 | P5 Final checks and code freeze | 30 to 31 Dec | M5: code freeze |
+
+## Decisions
+• LLM agent removed from scope
+• Two categories only: Appliances and All_Beauty
+• Error analysis (about 50 misclassified reviews per model) is a Must-have
+• Model D (local LLM zero-shot) is optional, only if ahead of schedule
+• Commits use the GitHub noreply email
 
 ## Environment
 • Miniforge at ~/miniforge3, conda environment `beyond-stars` (Python 3.11), channel conda-forge only
