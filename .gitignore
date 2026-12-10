@@ -1,0 +1,30 @@
+# Raw and large data: never committed (rebuilt from the notebooks)
+data/raw/
+data/interim/
+*.jsonl
+*.jsonl.gz
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Downloaded models, embeddings and large outputs
+models/
+*.npy
+*.pt
+*.safetensors
+
+# Private documents (proposal kept locally only)
+docs/private/
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# macOS and editor files
+.DS_Store
+.claude/settings.local.json

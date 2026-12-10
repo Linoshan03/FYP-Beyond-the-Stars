@@ -1,0 +1,34 @@
+# Conda environment for Beyond the Stars (libraries from proposal Table 8)
+# Create:   conda env create -f environment.yml
+# Activate: conda activate beyond-stars
+name: beyond-stars
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  # Notebooks in VS Code
+  - ipykernel
+  - ipywidgets
+  # Data storage and handling
+  - python-duckdb
+  - pandas
+  - pyarrow
+  # Classical ML and statistics
+  - scikit-learn
+  - statsmodels
+  - scipy
+  # Embeddings and transformers (PyTorch uses Apple MPS on M2)
+  - pytorch
+  - transformers
+  - sentence-transformers
+  # Topic modelling
+  - bertopic
+  - umap-learn
+  - hdbscan
+  - gensim
+  # Charts and dashboard
+  - matplotlib
+  - plotly
+  - streamlit>=1.60   # pinned: without it the solver picks 1.9, which breaks with new protobuf
+  # Utilities
+  - tqdm
