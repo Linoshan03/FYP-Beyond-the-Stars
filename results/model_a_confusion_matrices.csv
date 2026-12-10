@@ -1,0 +1,13 @@
+category,model,true,pred_negative,pred_neutral,pred_positive
+All_Beauty,LinearSVM,negative,1767,194,209
+All_Beauty,LinearSVM,neutral,329,226,302
+All_Beauty,LinearSVM,positive,253,251,6471
+All_Beauty,LogReg,negative,1731,312,127
+All_Beauty,LogReg,neutral,296,382,179
+All_Beauty,LogReg,positive,317,643,6015
+Appliances,LinearSVM,negative,1301,114,292
+Appliances,LinearSVM,neutral,190,116,240
+Appliances,LinearSVM,positive,236,153,7358
+Appliances,LogReg,negative,1354,217,136
+Appliances,LogReg,neutral,205,208,133
+Appliances,LogReg,positive,391,490,6866

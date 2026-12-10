@@ -1,0 +1,7 @@
+category,label,top_words
+Appliances,negative,"not, return, junk, broke, waste, terrible, weeks, won, poor, returning"
+Appliances,neutral,"but, however, it did, bit, ok, had to, works but, cooking, overpriced, piece"
+Appliances,positive,"great, perfect, perfectly, love, works, easy, happy, excellent, saved, good"
+All_Beauty,negative,"not, terrible, horrible, return, awful, disappointed, nothing, very disappointed, don, broke"
+All_Beauty,neutral,"but, however, okay, ok, though, not, three stars, but don, kinda, alright"
+All_Beauty,positive,"great, love, perfect, amazing, not too, awesome, best, excellent, nice, beautiful"
