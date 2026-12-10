@@ -1,0 +1,7 @@
+category,model,true,pred_negative,pred_neutral,pred_positive
+All_Beauty,LogReg_embeddings,negative,1550,488,132
+All_Beauty,LogReg_embeddings,neutral,265,433,159
+All_Beauty,LogReg_embeddings,positive,503,1081,5391
+Appliances,LogReg_embeddings,negative,1116,460,131
+Appliances,LogReg_embeddings,neutral,171,274,101
+Appliances,LogReg_embeddings,positive,645,1321,5781

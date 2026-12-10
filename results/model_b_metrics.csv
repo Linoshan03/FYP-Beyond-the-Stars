@@ -1,0 +1,3 @@
+category,model,C,n_test,macro_f1,accuracy
+All_Beauty,LogReg_embeddings,1.0,10002,0.6151648604157943,0.737252549490102
+Appliances,LogReg_embeddings,1.0,10000,0.5547683807164107,0.7171

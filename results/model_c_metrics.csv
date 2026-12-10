@@ -1,0 +1,3 @@
+category,model,C,n_test,macro_f1,accuracy
+Appliances,RoBERTa_pretrained,,10000,0.5792467728514726,0.765
+All_Beauty,RoBERTa_pretrained,,10002,0.6318655087739304,0.8135372925414917

@@ -1,0 +1,11 @@
+category,model,C,val_macro_f1
+Appliances,LogReg_embeddings,0.01,0.5306800547345948
+Appliances,LogReg_embeddings,0.1,0.5554172722385138
+Appliances,LogReg_embeddings,1.0,0.5661205038591225
+Appliances,LogReg_embeddings,10.0,0.5628258485796445
+Appliances,LogReg_embeddings,100.0,0.5619375802834113
+All_Beauty,LogReg_embeddings,0.01,0.5896096152078746
+All_Beauty,LogReg_embeddings,0.1,0.609107588879347
+All_Beauty,LogReg_embeddings,1.0,0.6193747318461051
+All_Beauty,LogReg_embeddings,10.0,0.615191515834619
+All_Beauty,LogReg_embeddings,100.0,0.612714181403739

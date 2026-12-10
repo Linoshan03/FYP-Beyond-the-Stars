@@ -47,3 +47,10 @@
 • Files changed: notebooks/01 to 05, scripts/download_data.py, results/model_a_*.csv, figures/fig01 to fig09, gold_set_to_label.csv, environment files.
 • Open problems: Linoshan must fill the human_label column in gold_set_to_label.csv (negative, neutral or positive) without looking at stars; written annotation guideline not yet drafted; the Model A scores are against star labels only (gold-set scores come after labelling); the EDA shows the share of negative reviews rose from about 2015, to mention in the report.
 • Next step: label the gold set, then Model B (sentence embeddings) and Model C (pretrained transformer), cross-category matrix and bootstrap intervals (P2).
+
+### 10 Dec 2026 (later): labelling tool, Models B and C
+• Done: annotation_guideline.md; labelling/label_app.py (Streamlit, saves each click to gold_set_to_label.csv, resumes at first unlabelled review); notebook 06 (Model B, MiniLM embeddings + LogReg) and 07 (Model C, pretrained RoBERTa, no training); results in results/model_b_* and model_c_*; fig10 and fig11.
+• Key numbers (test macro-F1 against star labels): Model B Appliances 0.555, All_Beauty 0.615; Model C Appliances 0.579, All_Beauty 0.632; for comparison Model A about 0.65 and 0.67. Embedding 100,000 reviews took about 1.2 minutes on the M2 GPU; Model C took 1.4 minutes for 20,002 reviews.
+• Decisions: guideline rule for delivery or seller complaints is to label the verdict on the product when it is judged, otherwise the sentiment expressed; embeddings cached in data/interim/ (not committed) for BERTopic reuse.
+• Open problems: gold set still to be labelled by Linoshan; these scores are against star labels only, so they are not yet evidence about label reliability; bootstrap intervals and McNemar test not yet done.
+• Next step: after labelling, score Models A, B and C against the gold labels, then Cohen's kappa by star level, cross-category matrix, bootstrap intervals, error analysis.

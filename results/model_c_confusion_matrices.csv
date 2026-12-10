@@ -1,0 +1,7 @@
+category,model,true,pred_negative,pred_neutral,pred_positive
+Appliances,RoBERTa_pretrained,negative,1385,236,86
+Appliances,RoBERTa_pretrained,neutral,280,150,116
+Appliances,RoBERTa_pretrained,positive,438,1194,6115
+All_Beauty,RoBERTa_pretrained,negative,1762,289,119
+All_Beauty,RoBERTa_pretrained,neutral,406,205,246
+All_Beauty,RoBERTa_pretrained,positive,269,536,6170
