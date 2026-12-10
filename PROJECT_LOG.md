@@ -39,3 +39,11 @@
 • Files changed: .claude/settings.json, .gitignore, .vscode/settings.json, environment.yml, environment.lock.yml, scripts/check_imports.py, PROJECT_LOG.md, folder structure.
 • Open problems: GitHub repository not yet created (needs Linoshan's GitHub login); about 3 days behind the plan (P0 was due 5 Dec), so P1 must be tight.
 • Next step: create the GitHub repository and push; start P1 by downloading the four Appliances and All_Beauty files into data/raw/.
+
+### 10 Dec 2026: P1 data foundation and Model A (target: Interim Submission 1)
+• Done: downloaded the four raw files (1.6 GB); notebooks 01 to 05 built and run: load into DuckDB, clean and weak labels, Product Analysis Set and Modelling Sample with product-grouped 70/10/20 splits, EDA (8 charts in figures/), Model A baseline (results/), gold_set_to_label.csv (300 reviews, stars hidden).
+• Key numbers: cleaned reviews Appliances 2,103,926 and All_Beauty 693,547; Modelling Sample 50,000 per category (no product in two splits, checked); Product Analysis Set 40 products per category (198,018 and 34,122 reviews). Model A test macro-F1: Appliances 0.649 (LogReg) and 0.650 (SVM); All_Beauty 0.673 (LogReg) and 0.668 (SVM). Neutral is the hardest class (F1 0.25 to 0.35).
+• Decisions: 40 products in the Product Analysis Set (smallest has 499 reviews, so All_Beauty stays and the Health & Personal Care fallback is not needed); reviews under 3 words kept for counts but excluded from modelling; hash-based seeded sampling (seed 42); gold set drawn from the test split, text only (titles excluded because they often contain the star rating).
+• Files changed: notebooks/01 to 05, scripts/download_data.py, results/model_a_*.csv, figures/fig01 to fig09, gold_set_to_label.csv, environment files.
+• Open problems: Linoshan must fill the human_label column in gold_set_to_label.csv (negative, neutral or positive) without looking at stars; written annotation guideline not yet drafted; the Model A scores are against star labels only (gold-set scores come after labelling); the EDA shows the share of negative reviews rose from about 2015, to mention in the report.
+• Next step: label the gold set, then Model B (sentence embeddings) and Model C (pretrained transformer), cross-category matrix and bootstrap intervals (P2).
