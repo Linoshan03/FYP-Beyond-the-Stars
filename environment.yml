@@ -9,6 +9,8 @@ dependencies:
   # Notebooks in VS Code
   - ipykernel
   - ipywidgets
+  - nbconvert   # run notebooks from the command line
+  - nbformat
   # Data storage and handling
   - python-duckdb
   - pandas
