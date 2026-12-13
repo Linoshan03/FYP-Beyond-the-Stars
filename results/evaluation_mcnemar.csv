@@ -1,0 +1,5 @@
+category,model_1,model_2,reference,only_1_correct,only_2_correct,p_value
+Appliances,A_LogReg,C_RoBERTa,stars_test_full,1415,637,1.4341365472042304e-67
+Appliances,A_LogReg,C_RoBERTa,human_gold,17,23,0.42959050784338615
+All_Beauty,A_LogReg,C_RoBERTa,stars_test_full,946,955,0.8544241329078536
+All_Beauty,A_LogReg,C_RoBERTa,human_gold,18,25,0.3603776529357674

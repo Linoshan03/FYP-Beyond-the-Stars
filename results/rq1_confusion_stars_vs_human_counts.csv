@@ -1,0 +1,7 @@
+weak_label,negative,neutral,positive,category
+negative,58,2,0,Appliances
+neutral,22,5,3,Appliances
+positive,3,10,47,Appliances
+negative,54,4,2,All_Beauty
+neutral,13,11,6,All_Beauty
+positive,6,5,49,All_Beauty
