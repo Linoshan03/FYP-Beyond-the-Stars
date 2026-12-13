@@ -1,0 +1,10 @@
+mistake_type,A_LogReg,B_Embeddings_LogReg,C_RoBERTa
+delivery_seller_or_listing,7,3,7
+fit_or_compatibility,3,0,1
+mixed_opinion,24,20,18
+neutral_borderline,4,3,0
+other,1,2,0
+sarcasm_irony,0,0,2
+short_vague_or_descriptive,2,5,12
+star_text_mismatch,2,1,2
+subtle_wording,7,16,8

@@ -1,0 +1,10 @@
+mistake_type,A_LogReg,B_Embeddings_LogReg,C_RoBERTa
+delivery_seller_or_listing,14.0,6.0,14.0
+fit_or_compatibility,6.0,0.0,2.0
+mixed_opinion,48.0,40.0,36.0
+neutral_borderline,8.0,6.0,0.0
+other,2.0,4.0,0.0
+sarcasm_irony,0.0,0.0,4.0
+short_vague_or_descriptive,4.0,10.0,24.0
+star_text_mismatch,4.0,2.0,4.0
+subtle_wording,14.0,32.0,16.0
